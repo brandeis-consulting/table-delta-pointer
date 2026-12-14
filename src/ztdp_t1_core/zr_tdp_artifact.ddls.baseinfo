@@ -1,0 +1,9 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_TDP_ARTIFACT",
+      "ZI_TDP_ARTIFACTVH",
+      "ZTDP_TAB"
+    ]
+  }
+}

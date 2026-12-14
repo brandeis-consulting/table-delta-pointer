@@ -1,0 +1,12 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_TDP_RESULTVH",
+      "ZI_TDP_RUNTYPEVH",
+      "ZTDP_RUN"
+    ],
+    "ASSOCIATED": [
+      "ZC_TDP_MONRUNTABLE"
+    ]
+  }
+}

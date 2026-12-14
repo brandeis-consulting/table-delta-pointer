@@ -1,0 +1,19 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Table Delta Pointer: Übertragung",
+    "originalLanguage": "de",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZTDP_JC_TRANSFER"
+  },
+  "parameters": {
+    "valueRangesParameters": [
+      {
+        "name": "S_GROUP",
+        "valueRanges": []
+      }
+    ]
+  }
+}

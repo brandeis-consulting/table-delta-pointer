@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_TDP_DOMAINVALUE",
+      "ZI_TDP_DOMAINVALUETEXT"
+    ]
+  }
+}

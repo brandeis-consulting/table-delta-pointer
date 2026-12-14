@@ -1,0 +1,12 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZTDP_CTL",
+      "ZTDP_GRP"
+    ],
+    "ASSOCIATED": [
+      "ZC_TDP_MONRUN",
+      "ZC_TDP_MONTABLE"
+    ]
+  }
+}

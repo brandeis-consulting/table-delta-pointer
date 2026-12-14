@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZTDP_NAMESTEM</ROLLNAME>
+    <DDLANGUAGE>D</DDLANGUAGE>
+    <HEADLEN>11</HEADLEN>
+    <SCRLEN1>09</SCRLEN1>
+    <SCRLEN2>11</SCRLEN2>
+    <SCRLEN3>31</SCRLEN3>
+    <DDTEXT>TDP: Namensstamm generierter Objekte</DDTEXT>
+    <REPTEXT>Namensstamm</REPTEXT>
+    <SCRTEXT_S>Namensst.</SCRTEXT_S>
+    <SCRTEXT_M>Namensstamm</SCRTEXT_M>
+    <SCRTEXT_L>Namensstamm generierter Objekte</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <DATATYPE>CHAR</DATATYPE>
+    <LENG>000014</LENG>
+    <OUTPUTLEN>000014</OUTPUTLEN>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <DD04L_EXTRA>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04L_EXTRA>
+  </asx:values>
+ </asx:abap>
+</abapGit>

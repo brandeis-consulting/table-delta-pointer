@@ -1,0 +1,19 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Table Delta Pointer: Prüfung",
+    "originalLanguage": "de",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZTDP_JC_CHECK"
+  },
+  "parameters": {
+    "valueRangesParameters": [
+      {
+        "name": "S_GROUP",
+        "valueRanges": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZTDP</ARBGB>
+    <MASTERLANG>D</MASTERLANG>
+    <STEXT>Table Delta Pointer</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Tabelle &amp;1 ist in den Einstellungen nicht vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Konsistenzgruppe &amp;1 ist nicht vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>SQL-Fehler &amp;1: &amp;2&amp;3&amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Namensstamm fehlt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Namensstamm &amp;1 enthält unzulässige Zeichen (erlaubt: A-Z, 0-9, _)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Namensstamm &amp;1 ist zu lang (höchstens &amp;2 Zeichen)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Objekt &amp;1 existiert bereits</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Tabelle &amp;1 hat den Status &amp;2; die Aktion ist nicht möglich</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Stand &amp;1 liegt vor dem ältesten Batch &amp;2 der Tabelle &amp;3; Lesen abgelehnt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Konsistenzgruppe &amp;1 ist durch einen anderen Lauf gesperrt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Datenbankprozedur der Tabelle &amp;1 ist fehlgeschlagen: &amp;2&amp;3&amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Übertragungsklasse &amp;1 ist nicht vorhanden oder nicht aktiv</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Name &amp;1 enthält unzulässige Zeichen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Tabelle &amp;1 hat keine Schlüsselfelder in den Einstellungen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Konsistenzgruppe &amp;1 ist nicht aktiv</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Tabellenname &amp;1 ist unzulässig: Unterstrich an 2. oder 3. Stelle</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Einstellung &amp;1 = &amp;2 wird noch nicht unterstützt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>Tabelle &amp;1 gehört nicht zur Konsistenzgruppe &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>Tabelle &amp;1 ist aktiv; vor dem Generieren deaktivieren</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Tabelle &amp;1 ist im Dictionary nicht als Datenbanktabelle vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>Generieren für Tabelle &amp;1 ist fehlgeschlagen: &amp;2&amp;3&amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>Kein Transportauftrag: Paket &amp;1 ist in keinem Auftrag gesperrt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Kein Paket für generierte Objekte in den globalen Einstellungen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Feld &amp;1 der Tabelle &amp;2 ist im Dictionary nicht vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Feld &amp;1: Referenzfeld &amp;2 fehlt in der Feldliste; Feld nicht in der View</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Objekte der Tabelle &amp;1 sind nicht generiert (Status &amp;2)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Delta-View &amp;1 ist nicht für ABAP Cloud freigegeben: &amp;2&amp;3&amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>Tabelle &amp;1 führt keine Historie (Stufe &amp;2)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>Stand &amp;1 liegt vor der Aktivierung von &amp;3 (Batch &amp;2); Lesen abgelehnt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Trigger: &amp;1 von &amp;2 vorhanden und gültig</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>Sequenz der Logtabellen ist vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Sequenz der Logtabellen fehlt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Generierte Objekte sind vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Generiertes Objekt &amp;1 fehlt oder ist veraltet</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>Feldliste: &amp;1 neue Felder, &amp;2 übertragene Felder fehlen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>Letzte Übertragung vor &amp;1 Minuten (Takt &amp;2 Minuten)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>Rückstand: &amp;1 Logsätze (Schwellwert &amp;2)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>Ältester Logsatz ist &amp;1 Minuten alt (Schwellwert &amp;2)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>Letzter Cleanup vor &amp;1 Minuten (Takt &amp;2 Minuten)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>Älteste Historie ist &amp;1 Tage alt (Haltefrist &amp;2 Tage)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>Größter Batch der Tabelle &amp;1, Stand der Gruppe &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>&amp;1 fehlgeschlagene Läufe seit der letzten Übertragung</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>Status der Tabelle: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>044</MSGNR>
+     <TEXT>Trigger fehlt oder ist ungültig; Änderungen können fehlen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>045</MSGNR>
+     <TEXT>Lauf für Gruppe &amp;1 fehlgeschlagen: &amp;2&amp;3&amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>046</MSGNR>
+     <TEXT>Namensstamm &amp;1 wird schon von der Tabelle &amp;2 verwendet</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>047</MSGNR>
+     <TEXT>Ab Stufe 2 ist eine Haltefrist für die Historie nötig</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>048</MSGNR>
+     <TEXT>Mindestens ein Nichtschlüsselfeld muss änderungsrelevant sein</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>049</MSGNR>
+     <TEXT>Feld &amp;1 hat großen Inhalt und kann nicht übertragen werden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>Aktion &amp;1 für Tabelle &amp;2 ist eingeplant; Ergebnis im Laufprotokoll</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>Tabelle &amp;1 ist aktiv und kann nicht gelöscht werden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>Tabelle &amp;1 hat außer dem Mandanten kein Schlüsselfeld</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>Hintergrundprozess für &amp;1 nicht eingeplant: &amp;2&amp;3&amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>Konsistenzgruppe fehlt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>055</MSGNR>
+     <TEXT>Einstellungen geändert: Objekte von &amp;1 müssen neu generiert werden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZTDP</ARBGB>
+     <MSGNR>056</MSGNR>
+     <TEXT>Tabelle &amp;1 ist aktiv; Feld &amp;2 lässt sich nicht ändern</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

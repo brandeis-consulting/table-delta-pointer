@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZTDP_RESULT</ROLLNAME>
+    <DDLANGUAGE>D</DDLANGUAGE>
+    <DOMNAME>ZTDP_RESULT</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>08</SCRLEN1>
+    <SCRLEN2>08</SCRLEN2>
+    <SCRLEN3>18</SCRLEN3>
+    <DDTEXT>TDP: Ergebnis eines Laufs</DDTEXT>
+    <REPTEXT>Ergebnis</REPTEXT>
+    <SCRTEXT_S>Ergebnis</SCRTEXT_S>
+    <SCRTEXT_M>Ergebnis</SCRTEXT_M>
+    <SCRTEXT_L>Ergebnis des Laufs</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <DD04L_EXTRA>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04L_EXTRA>
+  </asx:values>
+ </asx:abap>
+</abapGit>

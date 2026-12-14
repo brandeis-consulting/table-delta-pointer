@@ -1,0 +1,104 @@
+managed implementation in class zbp_r_tdp_table unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZR_TDP_Table alias Table
+persistent table ztdp_tab
+draft table ztdp_tab_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master ( global )
+with additional save
+{
+  field ( mandatory : create, readonly : update ) TableName;
+  field ( readonly ) CreatedBy, CreatedAt, LastChangedBy, LastChangedAt, LocalLastChangedAt;
+  // Pflichtfelder; bei einer aktiven Tabelle nicht änderbar, weil sie Namen und Aufbau
+  // der generierten Objekte bestimmen
+  field ( features : instance ) GroupId, NameStem, TdpLevel, KeepDpt;
+
+  create;
+  update;
+  delete ( features : instance );
+
+  // Die Feldliste kommt aus dem Dictionary; der Benutzer legt keine Felder an
+  association _Field { internal create; with draft; }
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare
+  {
+    validation validateTable;
+    validation validateSettings;
+    validation Field~validateFields;
+  }
+
+  determination setDefaults on modify { create; }
+  determination proposeFields on modify { create; }
+  // Nach einer Änderung passen die generierten Objekte nicht mehr: Status zurück auf Neu
+  determination markOutdated on save { field TdpLevel, NameStem, KeepDpt; }
+
+  validation validateTable on save { create; }
+  validation validateSettings on save { create; field GroupId, NameStem, TdpLevel, KeepDpt, RetentionHistory, TriggerType, ErrorMode; }
+
+  // Die Aktionen tragen nur eine Anforderung ein; ein Hintergrundprozess führt sie aus
+  action ( features : instance ) generateObjects result [1] $self;
+  action ( features : instance ) activateCapture result [1] $self;
+  action ( features : instance ) deactivateCapture result [1] $self;
+  action ( features : instance ) checkNow result [1] $self;
+
+  mapping for ztdp_tab corresponding
+    {
+      TableName          = tabname;
+      GroupId            = group_id;
+      NameStem           = name_stem;
+      TdpLevel           = tdp_level;
+      KeepDpt            = keep_dpt;
+      RetentionHistory   = retention_his;
+      RetentionDeleted   = retention_del;
+      TriggerType        = trigger_type;
+      ErrorMode          = error_mode;
+      FilterArchive      = filter_archive;
+      ClientFilter       = client_filter;
+      ThresholdBacklog   = thr_backlog;
+      ThresholdLogAge    = thr_log_age;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      LastChangedBy      = last_changed_by;
+      LastChangedAt      = last_changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+}
+
+define behavior for ZR_TDP_Field alias Field
+persistent table ztdp_fld
+draft table ztdp_fld_d
+etag master LocalLastChangedAt
+lock dependent by _Table
+authorization dependent by _Table
+with additional save
+{
+  field ( readonly ) TableName, FieldName, FieldPosition, IsKey, LocalLastChangedAt;
+
+  update;
+  internal delete;
+
+  association _Table { with draft; }
+
+  // Die Delta-View führt die übertragenen Felder: Status zurück auf Neu
+  determination markOutdated on save { field IsTransferred; }
+
+  validation validateFields on save { create; field IsTransferred, IsRelevant; }
+
+  mapping for ztdp_fld corresponding
+    {
+      TableName          = tabname;
+      FieldName          = fieldname;
+      FieldPosition      = field_pos;
+      IsKey              = is_key;
+      IsTransferred      = transfer;
+      IsRelevant         = relevant;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZR_TDP_FIELD"
+    ],
+    "ASSOCIATED": [
+      "ZC_TDP_TABLE",
+      "ZR_TDP_TABLE"
+    ],
+    "BASE": [
+      "ZR_TDP_FIELD"
+    ]
+  }
+}

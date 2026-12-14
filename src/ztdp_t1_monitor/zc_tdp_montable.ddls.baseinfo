@@ -1,0 +1,12 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZR_TDP_MONTABLE"
+    ],
+    "ASSOCIATED": [
+      "ZC_TDP_ARTIFACT",
+      "ZC_TDP_MONCHECK",
+      "ZC_TDP_MONRUNTABLE"
+    ]
+  }
+}

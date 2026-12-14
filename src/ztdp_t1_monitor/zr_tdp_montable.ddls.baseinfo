@@ -1,0 +1,12 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_TDP_LEVELVH",
+      "ZI_TDP_RESULTVH",
+      "ZI_TDP_STATUSVH",
+      "ZTDP_CTL",
+      "ZTDP_STAT",
+      "ZTDP_TAB"
+    ]
+  }
+}

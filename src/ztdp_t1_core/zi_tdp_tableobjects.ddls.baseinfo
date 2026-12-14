@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZTDP_GLOBAL",
+      "ZTDP_TAB"
+    ]
+  }
+}

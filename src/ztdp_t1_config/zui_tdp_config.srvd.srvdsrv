@@ -1,0 +1,7 @@
+@EndUserText.label: 'TDP: Einstellungen'
+define service ZUI_TDP_CONFIG {
+  expose ZC_TDP_Table    as WatchedTable;
+  expose ZC_TDP_Field    as WatchedField;
+  expose ZC_TDP_Group    as ConsistencyGroup;
+  expose ZC_TDP_Artifact as GeneratedObject;
+}

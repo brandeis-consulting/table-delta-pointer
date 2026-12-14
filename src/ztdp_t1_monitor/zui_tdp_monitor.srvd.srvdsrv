@@ -1,0 +1,9 @@
+@EndUserText.label: 'TDP: Monitor'
+define service ZUI_TDP_MONITOR {
+  expose ZC_TDP_MonTable    as TableStatus;
+  expose ZC_TDP_MonCheck    as CheckResult;
+  expose ZC_TDP_MonRun      as RunLog;
+  expose ZC_TDP_MonRunTable as RunLogTable;
+  expose ZC_TDP_MonGroup    as GroupStatus;
+  expose ZC_TDP_Artifact    as GeneratedObject;
+}

@@ -1,0 +1,16 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Table Delta Pointer: Prüfung",
+    "originalLanguage": "de",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "className": "ZCL_TDP_JOB_CHECK"
+  },
+  "parameters": [
+    {
+      "name": "S_GROUP"
+    }
+  ]
+}

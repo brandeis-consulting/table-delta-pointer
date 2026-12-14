@@ -1,0 +1,14 @@
+unmanaged implementation in class zbp_r_tdp_montable unique;
+strict ( 2 );
+
+// Nur lesend: Die Jobs schreiben den Status fort, die Anwendung zeigt ihn an.
+// Einziger Eingriff ist die Aktion, die den Prüflauf im Hintergrund anstößt;
+// er aktualisiert dabei auch die Zähler.
+define behavior for ZR_TDP_MonTable alias TableStatus
+lock master
+authorization master ( global )
+{
+  field ( readonly ) TableName;
+
+  action ( features : instance ) checkNow result [1] $self;
+}

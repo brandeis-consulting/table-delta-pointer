@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZTDP_FLD"
+    ],
+    "ASSOCIATED": [
+      "ZR_TDP_TABLE"
+    ]
+  }
+}

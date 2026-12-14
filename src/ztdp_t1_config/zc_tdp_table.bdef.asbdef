@@ -1,0 +1,30 @@
+projection;
+strict ( 2 );
+use draft;
+
+define behavior for ZC_TDP_Table alias Table
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+  use action generateObjects;
+  use action activateCapture;
+  use action deactivateCapture;
+  use action checkNow;
+
+  use association _Field { with draft; }
+}
+
+define behavior for ZC_TDP_Field alias Field
+{
+  use update;
+
+  use association _Table { with draft; }
+}

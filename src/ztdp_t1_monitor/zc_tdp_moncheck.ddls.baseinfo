@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZTDP_CHK",
+      "ZTDP_TAB"
+    ]
+  }
+}
