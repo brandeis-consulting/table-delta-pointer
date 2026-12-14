@@ -1,0 +1,5 @@
+# Enthält Zugangsdaten zum SAP-System
+.mcp.json
+
+# Lokale Einstellungen der Entwicklungsumgebung
+.claude/
